@@ -241,6 +241,9 @@ export default function RootLayout({
         </footer>
 
         <CookieConsent />
+        {/* Cookieless page-view counts (no cookies, no storage, no cross-site
+            identifier), so they run without consent. GA above stays opt-in. */}
+        <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
       </body>
     </html>
   );
