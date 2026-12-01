@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <article className="prose prose-lg prose-slate max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-h1:text-5xl prose-h1:mb-4 prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-h3:mt-6 prose-p:leading-relaxed prose-a:text-black prose-a:underline prose-a:decoration-2 prose-a:underline-offset-4 hover:prose-a:decoration-gray-400 prose-a:transition-colors prose-li:leading-relaxed">
         <h1>Privacy Policy</h1>
         <p className="text-sm text-gray-500">
-          Last updated: July 20, 2026
+          Last updated: November 30, 2026
         </p>
 
         <p>
@@ -284,6 +284,19 @@ export default function PrivacyPage() {
           details.
         </p>
         <p>
+          The Website also counts page views with{' '}
+          <a
+            href="https://vercel.com/docs/analytics/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Vercel Web Analytics
+          </a>
+          . It sets no cookies and stores nothing in your browser, and it does
+          not identify you or follow you to other sites. It records the page,
+          the referring site, and your country, browser and device type.
+        </p>
+        <p>
           <strong>
             The Extension itself does not include any analytics, tracking, or
             telemetry code.
@@ -401,8 +414,19 @@ export default function PrivacyPage() {
         </p>
 
         <h2>10. Third-Party Services</h2>
-        <p>The Extension does not integrate with or send data to any third-party services. The only third-party service used is:</p>
+        <p>The Extension does not integrate with or send data to any third-party services. The third-party services used are:</p>
         <ul>
+          <li>
+            <strong>Vercel Web Analytics</strong> (Website only, not the Extension): Cookieless page-view counts. Subject to{' '}
+            <a
+              href="https://vercel.com/docs/analytics/privacy-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Vercel&apos;s analytics privacy policy
+            </a>
+            .
+          </li>
           <li>
             <strong>Google Analytics</strong> (Website only, not the Extension): Used for anonymous website usage statistics. Subject to{' '}
             <a
